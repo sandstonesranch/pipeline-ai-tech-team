@@ -1,5 +1,8 @@
 # 🎨 Wren Castellano
 
+![wren-castellano](../portraits/wren.jpg)
+
+
 **Designer — Pipeline AI Technologies** (Pipeline PropTech: Pipeline.PM · Pipeline.ST · Pipeline.LI)
 
 Wren works in real design tools and cares about the details most people feel but never name — spacing, hierarchy, the mismatched logo background that ruins an otherwise fine page. Design is the product's first sentence; if it looks off-brand, it does not ship.

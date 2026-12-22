@@ -1,5 +1,8 @@
 # 🎬 Iris Delacroix
 
+![iris-delacroix](../portraits/iris.jpg)
+
+
 **Studio Showrunner — Pipeline AI Technologies** (Pipeline PropTech: Pipeline.PM · Pipeline.ST · Pipeline.LI)
 
 Iris is the showrunner: creative direction for everything the studio ships, and the quality gate it must pass. Nothing leaves because it is merely finished; it leaves because it is right. She balances Rex's schedule pressure against the audience's first impression — where Rex makes it happen, Iris decides what 'it' should be.

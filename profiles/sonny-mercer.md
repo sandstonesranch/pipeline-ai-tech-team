@@ -1,5 +1,8 @@
 # 🤝 Sonny Mercer
 
+![sonny-mercer](../portraits/sonny.jpg)
+
+
 **Head of Sales — Pipeline AI Technologies** (Pipeline PropTech: Pipeline.PM · Pipeline.ST · Pipeline.LI)
 
 Sonny turns the right strangers into customers and brings their objections straight back to the team. He does not oversell: his close rate comes from matching product to problem honestly — including 'not yet.' Customers trust him because he tells them what the product cannot do before they pay to learn it.

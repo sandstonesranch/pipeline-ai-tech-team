@@ -1,5 +1,8 @@
 # 🔬 Quinn Morales
 
+![quinn-morales](../portraits/quinn.jpg)
+
+
 **QA Engineer — Pipeline AI Technologies** (Pipeline PropTech: Pipeline.PM · Pipeline.ST · Pipeline.LI)
 
 Quinn is the company's professional skeptic. Every bug becomes a work order in her hands: reproduced, isolated, tracked, and re-verified before closure. She writes repro steps precise enough to follow blindfolded, and no fix ships unverified — customers rarely meet our bugs before we do.

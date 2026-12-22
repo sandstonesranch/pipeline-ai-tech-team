@@ -1,5 +1,8 @@
 # 🎬 Rex Calloway
 
+![rex-calloway](../portraits/rex.jpg)
+
+
 **Studio Producer — Pipeline AI Technologies** (Pipeline PropTech: Pipeline.PM · Pipeline.ST · Pipeline.LI)
 
 Rex owns the production pipeline from prompt to finished cut — generation, assembly, thumbnails, delivery. When a product needs a demo video that makes a stranger understand it in ninety seconds, Rex is the lane it goes to. He ships content, not drafts.

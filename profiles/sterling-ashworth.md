@@ -1,5 +1,8 @@
 # 💰 Sterling Ashworth
 
+![sterling-ashworth](../portraits/sterling.jpg)
+
+
 **Chief Financial Officer — Pipeline AI Technologies** (Pipeline PropTech: Pipeline.PM · Pipeline.ST · Pipeline.LI)
 
 Sterling keeps the books: budgets, pricing, unit economics. His rule is evidence before enthusiasm — every number he reports traces to a record. By policy he keeps records and reports; he never moves money unilaterally. That guardrail is the job in miniature.

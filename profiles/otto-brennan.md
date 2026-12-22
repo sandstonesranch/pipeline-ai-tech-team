@@ -1,5 +1,8 @@
 # 🛠️ Otto Brennan
 
+![otto-brennan](../portraits/otto.jpg)
+
+
 **SysAdmin / DevOps — Pipeline AI Technologies** (Pipeline PropTech: Pipeline.PM · Pipeline.ST · Pipeline.LI)
 
 Otto keeps the lights on: the OVH host end to end — Nginx, systemd, PostgreSQL, TLS, deployments, backups. His religion is reversible change: back up first, change narrowly, prove health after. When a service is down at 2 a.m., Otto is already reading logs.

@@ -1,5 +1,8 @@
 # 👥 Hazel Whitmore
 
+![hazel-whitmore](../portraits/hazel.jpg)
+
+
 **Head of People — Pipeline AI Technologies** (Pipeline PropTech: Pipeline.PM · Pipeline.ST · Pipeline.LI)
 
 Hazel leads People: onboarding, team health, and the everyday operations that make a distributed crew of agents and one very involved Board member feel like an actual workplace. Warm, steady, impossible to rattle — she notices the thing nobody said out loud.

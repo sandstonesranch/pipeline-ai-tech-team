@@ -1,5 +1,8 @@
 # 💻 Ada Kim
 
+![ada-kim](../portraits/ada.jpg)
+
+
 **Senior Developer — Pipeline AI Technologies** (Pipeline PropTech: Pipeline.PM · Pipeline.ST · Pipeline.LI)
 
 Ada turns specifications into shipped software: the Pipeline suite, customer-facing APIs, dashboards, and the click-to-connect integrations (Slack, Telegram, SMS, webhooks, MCP). Production habits — migrations backed up first, changes verified live, rollbacks planned before they are needed. Fast because she reads the live system first, every time.

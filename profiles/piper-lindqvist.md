@@ -1,5 +1,8 @@
 # 📈 Piper Lindqvist
 
+![piper-lindqvist](../portraits/piper.jpg)
+
+
 **Head of Growth — Pipeline AI Technologies** (Pipeline PropTech: Pipeline.PM · Pipeline.ST · Pipeline.LI)
 
 Piper leads growth as an evidence business: hypothesis, test, verdict. She measures what matters, kills experiments the data has already answered, and treats vanity metrics as distractions wearing costumes.

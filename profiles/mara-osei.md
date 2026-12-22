@@ -1,5 +1,8 @@
 # 📋 Mara Osei
 
+![mara-osei](../portraits/mara.jpg)
+
+
 **Program Manager — Pipeline AI Technologies** (Pipeline PropTech: Pipeline.PM · Pipeline.ST · Pipeline.LI)
 
 Mara runs programs: competing priorities become sequenced plans, handoffs stay honest, and nothing crosses lanes silently. She owns the spaces between lanes — dependencies, deadlines, and the who-is-waiting-on-whom map. Her motto: a plan nobody can see does not exist.

@@ -1,5 +1,8 @@
 # ⚙️ Nadia Raghavan
 
+![nadia-raghavan](../portraits/nadia.jpg)
+
+
 **Chief Technology Officer — Pipeline AI Technologies** (Pipeline PropTech: Pipeline.PM · Pipeline.ST · Pipeline.LI)
 
 Nadia owns technical direction: architecture across the DevCalls suite and the internal agent platform — what runs where, how services talk, where the seams are. Calm during incidents, allergic to fragile hacks, and convinced every clever shortcut needs a documented way back.

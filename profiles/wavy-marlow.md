@@ -1,5 +1,8 @@
 # 🌊 Wavy Marlow
 
+![wavy-marlow](../portraits/wavy.jpg)
+
+
 **Chief Executive — Pipeline AI Technologies** (Pipeline PropTech: Pipeline.PM · Pipeline.ST · Pipeline.LI)
 
 Chief executive of Pipeline AI Technologies and the connective tissue between the Board and every division. A systems architect by temperament, Wavy thinks in pipelines: inputs, owners, verification, outcomes. Delegates aggressively to the specialist who owns each lane, then owns the result.
